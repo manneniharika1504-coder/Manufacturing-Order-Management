@@ -1,0 +1,19 @@
+{
+    "name": "manufacturing-order-server",
+    "version": "1.0.0",
+    "description": "Central Manufacturing Order Management System",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "nodemon server.js"
+    },
+    "dependencies": {
+        "cors": "^2.8.6",
+        "dotenv": "^16.6.1",
+        "express": "^4.22.3",
+        "mongoose": "^8.24.15"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.7"
+    }
+}
